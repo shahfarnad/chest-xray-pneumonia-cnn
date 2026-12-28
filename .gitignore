@@ -1,0 +1,11 @@
+# Ignore large image datasets
+chest_xray/
+chest_xray_split/
+
+# Ignore large saved model weights
+outputs/*.keras
+
+# Ignore Python cache & local environments
+__pycache__/
+venv/
+.env
